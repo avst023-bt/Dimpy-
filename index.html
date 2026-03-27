@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I'm Sorry ❤️</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        color: #333;
+        text-align: center;
+    }
+
+    .container {
+        padding: 50px 20px;
+    }
+
+    h1 {
+        font-size: 3em;
+        color: #fff;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    p {
+        font-size: 1.3em;
+        max-width: 700px;
+        margin: 20px auto;
+        line-height: 1.6;
+        animation: fadeIn 3s ease-in-out;
+    }
+
+    .heart {
+        font-size: 50px;
+        animation: heartbeat 1.5s infinite;
+    }
+
+    button {
+        padding: 12px 25px;
+        font-size: 1em;
+        border: none;
+        border-radius: 25px;
+        background-color: #ff6b81;
+        color: white;
+        cursor: pointer;
+        margin-top: 20px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background-color: #ff4757;
+    }
+
+    .hidden-message {
+        display: none;
+        margin-top: 30px;
+        font-size: 1.4em;
+        color: #fff;
+    }
+
+    @keyframes heartbeat {
+        0% { transform: scale(1); }
+        25% { transform: scale(1.2); }
+        50% { transform: scale(1); }
+        75% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+</style>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+
+<div class="container">
+    <h1>I'm Really Sorry, Dimpy ❤️</h1>
+
+    <div class="heart">💖</div>
+
+    <p>
+        I know I made you sad, and that’s the last thing I ever want to do.
+        You mean so much to me, more than I can properly express in words.
+    </p>
+
+    <p>
+        You are the most special person in my life. Your smile, your care, your presence —
+        everything about you makes my world better.
+    </p>
+
+    <p>
+        I truly regret my mistake, and I promise to learn from it.
+        Please forgive me and give me a chance to make things right again.
+    </p>
+
+    <button onclick="showMessage()">Click if you still love me ❤️</button>
+
+    <div class="hidden-message" id="message">
+        No matter what happens, you will always be my favorite person 💕
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+</script>
+<script src="script.js"></script>
+</body>
+</html>
